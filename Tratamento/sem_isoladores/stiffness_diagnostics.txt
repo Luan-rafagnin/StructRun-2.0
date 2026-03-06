@@ -1,0 +1,15 @@
+matrix_used,K
+n_gdl,36
+dofs_ux,12
+dofs_uy,12
+dofs_rz,12
+tol,1.000000e-12
+cross_ux_uy_pairs,144
+cross_ux_uy_count,0
+cross_ux_uy_max,0.00000000e+00
+cross_ux_rz_pairs,144
+cross_ux_rz_count,21
+cross_ux_rz_max,1.11106667e+00
+cross_uy_rz_pairs,144
+cross_uy_rz_count,24
+cross_uy_rz_max,3.99984000e-01

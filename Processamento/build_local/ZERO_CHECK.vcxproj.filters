@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\build_local\CMakeFiles\87a639b576792abd640fc1e3c29adea2\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{6D6B2315-701E-3B2B-BC70-3687584B0960}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

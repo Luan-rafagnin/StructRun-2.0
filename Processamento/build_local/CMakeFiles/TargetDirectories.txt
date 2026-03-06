@@ -1,0 +1,4 @@
+C:/Users/luan-/Desktop/3/StructRun 3.0/Processamento/build_local/CMakeFiles/StructRun.dir
+C:/Users/luan-/Desktop/3/StructRun 3.0/Processamento/build_local/CMakeFiles/StructRunDynamic.dir
+C:/Users/luan-/Desktop/3/StructRun 3.0/Processamento/build_local/CMakeFiles/ALL_BUILD.dir
+C:/Users/luan-/Desktop/3/StructRun 3.0/Processamento/build_local/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,72 @@
+{
+  "Ret 200x400": {
+    "name": "Ret 200x400",
+    "section_type": "rectangular",
+    "A": 0.08000000000000002,
+    "Iz": 0.001066666666666667,
+    "dimensions": {
+      "b": 0.2,
+      "h": 0.4
+    }
+  },
+  "Ret 300x500": {
+    "name": "Ret 300x500",
+    "section_type": "rectangular",
+    "A": 0.15,
+    "Iz": 0.0031249999999999997,
+    "dimensions": {
+      "b": 0.3,
+      "h": 0.5
+    }
+  },
+  "Circ ∅300": {
+    "name": "Circ ∅300",
+    "section_type": "circular",
+    "A": 0.07068583470577035,
+    "Iz": 0.00039760782021995816,
+    "dimensions": {
+      "d": 0.3
+    }
+  },
+  "IPE 200": {
+    "name": "IPE 200",
+    "section_type": "i_shape",
+    "A": 0.0026699000000000002,
+    "Iz": 1.830269009166668e-05,
+    "dimensions": {
+      "bf": 0.1,
+      "tf": 0.0085,
+      "h": 0.2,
+      "tw": 0.0053
+    }
+  },
+  "ssss": {
+    "name": "ssss",
+    "section_type": "circular",
+    "A": 0.07068583470577035,
+    "Iz": 0.00039760782021995816,
+    "dimensions": {
+      "d": 0.3
+    }
+  },
+  "Vigas 20 x 50": {
+    "name": "Vigas 20 x 50",
+    "section_type": "rectangular",
+    "A": 0.1,
+    "Iz": 0.0020833333333333333,
+    "dimensions": {
+      "b": 0.2,
+      "h": 0.5
+    }
+  },
+  "Pilares 20 x 40": {
+    "name": "Pilares 20 x 40",
+    "section_type": "rectangular",
+    "A": 0.08000000000000002,
+    "Iz": 0.001066666666666667,
+    "dimensions": {
+      "b": 0.2,
+      "h": 0.4
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build StructRunDynamic",
+			"type": "shell",
+			"command": "cmake",
+			"args": [
+				"--build",
+				"Processamento/build",
+				"--config",
+				"Release"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "CMake Configure (build_local)",
+			"type": "shell",
+			"command": "cmake",
+			"args": [
+				"-S",
+				"Processamento",
+				"-B",
+				"Processamento/build_local"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build StructRunDynamic (build_local)",
+			"type": "shell",
+			"command": "cmake",
+			"args": [
+				"--build",
+				"Processamento/build_local",
+				"--config",
+				"Release"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Build StructRunDynamic (build_local)",
+			"type": "shell",
+			"command": "cmake",
+			"args": [
+				"--build",
+				"Processamento/build_local",
+				"--config",
+				"Release"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\main_dynamic.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\FileReader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\Isolators.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\StiffnessMatrix.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\TimeHistory.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\NewmarkSolver.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\OutputExporter.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\DataStructures.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\FileReader.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\Isolators.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\StiffnessMatrix.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\TimeHistory.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\NewmarkSolver.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\OutputExporter.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\luan-\Desktop\3\StructRun 3.0\Processamento\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{A6EA8C87-A513-35DA-A141-12CE0A5039DD}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{D25C02DB-BFFC-34AB-ACCD-337DBB19B280}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

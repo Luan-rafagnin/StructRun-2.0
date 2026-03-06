@@ -1,0 +1,123 @@
+STRUCTRUN - Pre-processing Mode 2
+Read Mode
+2
+Number of nodes
+15
+List of nodes: ID X Y
+1 0.0 0.0
+2 5.0 0.0
+3 10.0 0.0
+4 0.0 3.0
+5 5.0 3.0
+6 10.0 3.0
+7 0.0 6.0
+8 5.0 6.0
+9 10.0 6.0
+10 0.0 9.0
+11 5.0 9.0
+12 10.0 9.0
+13 0.0 12.0
+14 5.0 12.0
+15 10.0 12.0
+Number of elements
+20
+List of elements: ID Node_i Node_j
+4 1 4
+5 2 5
+6 3 6
+7 4 7
+8 5 8
+9 6 9
+10 7 10
+11 8 11
+12 9 12
+13 10 13
+14 11 14
+15 12 15
+16 4 5
+17 5 6
+18 7 8
+19 8 9
+20 10 11
+21 11 12
+22 13 14
+23 14 15
+Elasticity modulus [MPa]
+200000.0
+Shear modulus [MPa]
+80000.0
+Elements areas [m²]: ID Area
+4 0.01
+5 0.01
+6 0.01
+7 0.01
+8 0.01
+9 0.01
+10 0.01
+11 0.01
+12 0.01
+13 0.01
+14 0.01
+15 0.01
+16 0.01
+17 0.01
+18 0.01
+19 0.01
+20 0.01
+21 0.01
+22 0.01
+23 0.01
+Elements inertia [m⁴]: ID Inertia
+4 8.333e-06
+5 8.333e-06
+6 8.333e-06
+7 8.333e-06
+8 8.333e-06
+9 8.333e-06
+10 8.333e-06
+11 8.333e-06
+12 8.333e-06
+13 8.333e-06
+14 8.333e-06
+15 8.333e-06
+16 8.333e-06
+17 8.333e-06
+18 8.333e-06
+19 8.333e-06
+20 8.333e-06
+21 8.333e-06
+22 8.333e-06
+23 8.333e-06
+Fixities (supports): Node Ux Uy Rz
+1 1 1 1
+2 1 1 1
+3 1 1 1
+Number of isolators
+0
+Isolator Properties (SupportNode ElementId k1[kN/m] k2[kN/m] Fy[kN] [FPS W R])
+Distributed loads [kN/m]: Element w1 [w2]
+Nodal loads [kN]: Node Fx Fy Mz
+Nodal masses [kg]: Node Mass
+1 0.0
+2 0.0
+3 0.0
+4 1225.0
+5 1850.0
+6 1225.0
+7 1225.0
+8 1850.0
+9 1225.0
+10 1225.0
+11 1850.0
+12 1225.0
+13 925.0
+14 1550.0
+15 925.0
+Zoom Factor - Deformability
+1.0
+Zoom Factor - Normal Effort
+1.0
+Zoom Factor - Transverse Effort
+1.0
+Zoom Factor - Bending Moment
+1.0

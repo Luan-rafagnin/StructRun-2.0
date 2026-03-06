@@ -1,0 +1,10 @@
+^C:\USERS\LUAN-\DESKTOP\3\STRUCTRUN 3.0\PROCESSAMENTO\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/luan-/Desktop/3/StructRun 3.0/Processamento" "-BC:/Users/luan-/Desktop/3/StructRun 3.0/Processamento/build_local" --check-stamp-file "C:/Users/luan-/Desktop/3/StructRun 3.0/Processamento/build_local/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

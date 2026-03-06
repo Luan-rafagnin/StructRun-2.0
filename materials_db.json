@@ -1,0 +1,51 @@
+{
+  "Betão C25/30": {
+    "name": "Betão C25/30",
+    "E": 31000.0,
+    "nu": 0.2,
+    "gamma": 25.0,
+    "alpha": 1e-05
+  },
+  "Betão C30/37": {
+    "name": "Betão C30/37",
+    "E": 33000.0,
+    "nu": 0.2,
+    "gamma": 25.0,
+    "alpha": 1e-05
+  },
+  "Aço A500": {
+    "name": "Aço A500",
+    "E": 200000.0,
+    "nu": 0.3,
+    "gamma": 78.5,
+    "alpha": 1.2e-05
+  },
+  "Aço S275": {
+    "name": "Aço S275",
+    "E": 210000.0,
+    "nu": 0.3,
+    "gamma": 78.5,
+    "alpha": 1.2e-05
+  },
+  "Aço S355": {
+    "name": "Aço S355",
+    "E": 210000.0,
+    "nu": 0.3,
+    "gamma": 78.5,
+    "alpha": 1.2e-05
+  },
+  "Alumínio 6061": {
+    "name": "Alumínio 6061",
+    "E": 69000.0,
+    "nu": 0.33,
+    "gamma": 27.0,
+    "alpha": 2.3e-05
+  },
+  "Madeira Pinho": {
+    "name": "Madeira Pinho",
+    "E": 12000.0,
+    "nu": 0.35,
+    "gamma": 5.0,
+    "alpha": 5e-05
+  }
+}

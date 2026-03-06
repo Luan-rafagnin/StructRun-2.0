@@ -1,0 +1,48 @@
+{
+  "timestamp": "2026-03-05T22:59:51.411435",
+  "data_types_processed": [
+    "displacements.txt",
+    "velocities.txt",
+    "accelerations.txt"
+  ],
+  "files": {
+    "displacements.txt": "C:/Users/luan-/Desktop/3/StructRun 3.0/Tratamento/sem_isoladores/displacements.txt",
+    "velocities.txt": "C:/Users/luan-/Desktop/3/StructRun 3.0/Tratamento/sem_isoladores/velocities.txt",
+    "accelerations.txt": "C:/Users/luan-/Desktop/3/StructRun 3.0/Tratamento/sem_isoladores/accelerations.txt"
+  },
+  "statistics": {
+    "displacements.txt": {
+      "n_gdls": 36,
+      "n_timesteps": 2001,
+      "time_range": [
+        0.0,
+        20.0
+      ],
+      "global_max": 0.0756605576,
+      "global_min": -0.024012531,
+      "global_mean": 0.0207238795467909
+    },
+    "velocities.txt": {
+      "n_gdls": 36,
+      "n_timesteps": 2001,
+      "time_range": [
+        0.0,
+        20.0
+      ],
+      "global_max": 0.115347118,
+      "global_min": -0.102315059,
+      "global_mean": 0.0010134662475849144
+    },
+    "accelerations.txt": {
+      "n_gdls": 36,
+      "n_timesteps": 2001,
+      "time_range": [
+        0.0,
+        20.0
+      ],
+      "global_max": 1.69711541,
+      "global_min": -1.70555596,
+      "global_mean": -2.0704016515873867e-05
+    }
+  }
+}
